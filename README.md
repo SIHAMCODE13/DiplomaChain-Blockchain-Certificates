@@ -189,4 +189,4 @@ Signature numérique des diplômes (EIP-712), Verifiable Credentials W3C, meta-t
 - **Siham TALBI** – [@SIHAMCODE13](https://github.com/SIHAMCODE13)
 - **Ferdaws MASROUR**
 
-*ENSA Fès – Élèves-ingénieurs 3ᵉ année – 2026/2027*
+*ENSA Fès – Élèves-ingénieurs 5ᵉ année – 2026/2027*
